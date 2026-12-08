@@ -1,6 +1,6 @@
 {
   "name": "classgrid",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Use your Classgrid account in Claude: your projects and their code on GitHub, Classgrid AI chat history, live docs and pages, schedules and reminders, Grid team chats, and your connected apps.",
   "author": {
     "name": "Classgrid",
