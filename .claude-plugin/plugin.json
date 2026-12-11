@@ -10,7 +10,6 @@
   "homepage": "https://classgrid.in/agent",
   "repository": "https://github.com/Classgrid/classgrid-claude-plugin",
   "license": "SEE LICENSE IN LICENSE",
-  "privacyPolicyUrl": "https://classgrid.in/privacy",
   "keywords": [
     "classgrid",
     "projects",
@@ -23,3 +22,4 @@
     "productivity"
   ]
 }
+
